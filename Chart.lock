@@ -1,6 +1,6 @@
 dependencies:
 - name: openbao
   repository: oci://ghcr.io/openbao/charts
-  version: 0.28.5
-digest: sha256:f05613379565d33edbae26e51fe9aee4996b5e15afc59e0ebc3b8e5c24444b21
-generated: "2026-08-10T11:13:23.26191+02:00"
+  version: 0.30.9
+digest: sha256:a72c5306c6e4117956c760c0a7494a46835d1b1162f619af85580c8eff54f374
+generated: "2026-12-18T03:01:12.602724337Z"
